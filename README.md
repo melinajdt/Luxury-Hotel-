@@ -23,8 +23,8 @@ This project was built using **HTML5** and **CSS3** as part of my frontend devel
 
 ## 🌐 Live Demo
 
-🔗 **Live Demo:** https://melinajdt.github.io/assignment-3/
-> **Note:** This project is still under development, so the live demo may change as new features are added. 🚧✨
+🔗 **Live Demo:**  https://melinajdt.github.io/Luxury-Hotel-/
+
 
 Made ❤️ by **Melina**
 
