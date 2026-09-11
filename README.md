@@ -1,4 +1,4 @@
-# assignment-3
+# Luxury Hotel✨
 #  HTML & CSS Practice Project
 
 Welcome to my third frontend practice project! 💻✨
